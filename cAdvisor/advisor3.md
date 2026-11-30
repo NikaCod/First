@@ -17,3 +17,5 @@ docker run -d \
 ```
 
 Откройте в браузере: http://localhost:8082
+
+![](/img/cadvisor1.png)

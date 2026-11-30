@@ -12,6 +12,8 @@ docker run -d -v ollama_data:/root/.ollama -p 11434:11434 --name ollama ollama/o
 docker exec -it ollama ollama run phi4
 ```
 
+![](/img/ollama1.png)
+
 выйти из командного режима нейросети:
 
 ```shell

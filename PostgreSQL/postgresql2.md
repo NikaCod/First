@@ -26,7 +26,7 @@ docker exec -it my-postgres psql -U postgres
 \l
 ```
 
-![]()
+![](/img/postgresql1.png)
 
 Получить версию:
 
@@ -34,7 +34,7 @@ docker exec -it my-postgres psql -U postgres
 SELECT version();
 ```
 
-![]()
+![](/img/postgresql2.png)
 
 выйти из БД
 

@@ -6,6 +6,8 @@ docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 
 Проверка: открыть http://localhost:8088 в браузере
 
+![](/img/welcometodocker1.png)
+
 Зайти в контейнер
 
 ```shell
@@ -24,15 +26,21 @@ uname -a
 cat /etc/os-release
 ```
 
+![](/img/welcometodocker2.png)
+
 Диспетчер ресурсов
 
 ```shell
 top
 ```
 
+![](/img/welcometodocker3.png)
+
 ```shell
 tree
 ```
+
+![](/img/welcometodocker4.png)
 
 Обновить источники приложений
 
@@ -51,6 +59,8 @@ apk add fastfetch
 ```shell
 fastfetch
 ```
+
+![](/img/welcometodocker5.png)
 
 Выйти из контейнера
 

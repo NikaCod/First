@@ -31,4 +31,6 @@ apt update && apt install fastfetch
 fastfetch
 ```
 
+![](/img/ubuntu1.png)
+
 Выйти из контейнера можно по команде exit

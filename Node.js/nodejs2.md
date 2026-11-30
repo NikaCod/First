@@ -12,6 +12,8 @@ docker run -it --rm node:alpine node
 console.log('Hello from Docker!');
 ```
 
+![](/img/nodejs1.png)
+
 Для выхода из консоли:
 
 ```shell

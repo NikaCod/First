@@ -11,3 +11,7 @@ docker run -d \
 ```
 
 Откройте в браузере: http://localhost:8084
+
+![](/img/fileserver1.png)
+
+![](/img/fileserver2.png)

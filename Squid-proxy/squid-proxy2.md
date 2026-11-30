@@ -9,4 +9,6 @@ docker run -d \
   ubuntu/squid:latest
 ```
 
-Проверьте браузер на использование proxy: localhost:3128
+Проверьте браузер на использование proxy: http://localhost:3128
+
+![](/img/squidproxy1.png)

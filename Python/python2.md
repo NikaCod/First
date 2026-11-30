@@ -26,4 +26,6 @@ docker run --rm -v "$(pwd)":/app python:alpine python /app/script.py
 docker run -it --rm python:alpine python
 ```
 
+![](/img/python1.png)
+
 выйти из контейнера по exit
