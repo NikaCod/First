@@ -21,3 +21,7 @@
 # Командный проект
 
 - [диваны мибомбо](https://github.com/demoh544/group_project_mibimbo.git)
+
+# Лабораторные работы папка
+
+- [lab's](/Lab's/)
