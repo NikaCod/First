@@ -26,6 +26,8 @@ micro /usr/local/apache2/htdocs/index.html
 
 Обновите страницу в браузере: http://localhost:8081
 
+![](/img/apache3.png)
+
 Выйти из контейнера:
 
 ```shell
