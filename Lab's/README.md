@@ -1,49 +1,49 @@
 # Лабораторные работы
 
-1. - [adminer](/Adminer/)
+1. - [adminer](/Lab's/Adminer/)
 
-2. - [altlindocker](/AltlnDocker/)
+2. - [altlindocker](/Lab's/AltlnDocker/)
 
-3. - [apache+staticsite](/Apache+StaticSite/)
+3. - [apache+staticsite](/Lab's/Apache+StaticSite/)
 
-4. - [apache](/Apache/)
+4. - [apache](/Lab's/Apache/)
 
-5. - [doom](/Doom/)
+5. - [doom](/Lab's/Doom/)
 
-6. - [httpserverdiles](/HTTPserverFiles/)
+6. - [httpserverfiles](/Lab's/HTTPserverFiles/)
 
-7. - [jira](/Jira/)
+7. - [jira](/Lab's/Jira/)
 
-8. - [libredb_studio](/LibreDBStudio/)
+8. - [libredb_studio](/Lab's/LibreDBStudio/)
 
-9. - [metasploitable2](/Metasploitable2_Docker/)
+9. - [metasploitable2](/Lab's/Metasploitable2_Docker/)
 
-10. - [mongodb](/MongoDB/)
+10. - [mongodb](/Lab's/MongoDB/)
 
-11. - [mysql](/MySQL/)
+11. - [mysql](/Lab's/MySQL/)
 
-12. - [nginx](/Nginx/)
+12. - [nginx](/Lab's/Nginx/)
 
-13. - [nodejs](/Node.js/)
+13. - [nodejs](/Lab's/Node.js/)
 
-14. - [ollama](/Ollama/)
+14. - [ollama](/Lab's/Ollama/)
 
-15. - [portainer](/Portainer/)
+15. - [portainer](/Lab's/Portainer/)
 
-16. - [postgresql](/PostgreSQL/)
+16. - [postgresql](/Lab's/PostgreSQL/)
 
-17. - [python](/Python/)
+17. - [python](/Lab's/Python/)
 
-18. - [redis](/Redis/)
+18. - [redis](/Lab's/Redis/)
 
-19. - [squid-proxy](/Squid-proxy/)
+19. - [squid-proxy](/Lab's/Squid-proxy/)
 
-20. - [ubuntu](/Ubuntu/)
+20. - [ubuntu](/Lab's/Ubuntu/)
 
-21. - [welcometodocker](/Welcome-to-Docker/)
+21. - [welcometodocker](/Lab's/Welcome-to-Docker/)
 
-22. - [cadvisor](/cAdvisor/)
+22. - [cadvisor](/Lab's/cAdvisor/)
 
-23. - [fileserver](/File-server/)
+23. - [fileserver](/Lab's/File-server/)
 
-24. - [speedtest](/Speed-Test/)
+24. - [speedtest](/Lab's/Speed-Test/)
