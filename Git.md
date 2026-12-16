@@ -322,5 +322,3 @@ git branch -d test
 ```shell
 git push origin --delete test
 ```
-
-### Слияние веток
