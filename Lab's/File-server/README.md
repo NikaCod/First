@@ -8,6 +8,6 @@
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/File-server/fileserver1.md)
+- [Подготовка](/Lab's/File-server/fileserver1.md)
 
-- [Загрузить, создать и апустить контейнер с simple-http-server для раздачи файлов](/File-server/fileserver2.md)
+- [Загрузить, создать и апустить контейнер с simple-http-server для раздачи файлов](/Lab's/File-server/fileserver2.md)

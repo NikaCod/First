@@ -8,12 +8,12 @@
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/Ollama/ollama1.md)
+- [Подготовка](/Lab's/Ollama/ollama1.md)
 
-- [Вариант 1. Ollama+phi4](/Ollama/ollama2.md)
+- [Вариант 1. Ollama+phi4](/Lab's/Ollama/ollama2.md)
 
-- [Вариант 2. Ollama + Open WebUI](/Ollama/ollama3.md)
+- [Вариант 2. Ollama + Open WebUI](/Lab's/Ollama/ollama3.md)
 
-- [Вариант 3. Ollama + Open WebUI в двух контейнерах](/Ollama/ollama4.md)
+- [Вариант 3. Ollama + Open WebUI в двух контейнерах](/Lab's/Ollama/ollama4.md)
 
-- [Опционально: полная очистка Open WebUI (безопасная)](/Ollama/ollama5.md)
+- [Опционально: полная очистка Open WebUI (безопасная)](/Lab's/Ollama/ollama5.md)

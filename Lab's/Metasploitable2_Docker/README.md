@@ -12,8 +12,8 @@
 Metasploitable2 — специально уязвимая виртуальная машина Linux, созданная проектом Metasploit. Предназначена для использования в качестве среды обучения и тестирования для специалистов и энтузиастов в области безопасности, чтобы практиковать навыки взлома и пентеста.
 ```
 
-- [Подготовка](/Metasploitable2_Docker/metasploitable2.md)
+- [Подготовка](/Lab's/Metasploitable2_Docker/metasploitable2.md)
 
-- [Получение образа, создание контейнера и его запуск](/Metasploitable2_Docker/metasploitable22.md)
+- [Получение образа, создание контейнера и его запуск](/Lab's/Metasploitable2_Docker/metasploitable22.md)
 
-- [Управление контейнером и его образом](/Metasploitable2_Docker/metasploitable23.md)
+- [Управление контейнером и его образом](/Lab's/Metasploitable2_Docker/metasploitable23.md)

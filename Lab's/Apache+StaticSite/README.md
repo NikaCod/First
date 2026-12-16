@@ -2,10 +2,10 @@
 
 > Для выполнения этого задания используйте WSL или любой другой Linux или Mac!
 
-- [Подготовка](/Apache+StaticSite/Apache+StaticSite.md)
+- [Подготовка](/Lab's/Apache+StaticSite/Apache+StaticSite.md)
 
-- [Создание каталога проекта](/Apache+StaticSite/Apache+StaticSite2.md)
+- [Создание каталога проекта](/Lab's/Apache+StaticSite/Apache+StaticSite2.md)
 
-- [Запустите Apache с монтированием папки](/Apache+StaticSite/Apache+StaticSite3.md)
+- [Запустите Apache с монтированием папки](/Lab's/Apache+StaticSite/Apache+StaticSite3.md)
 
-- [Запустите Apache с монтированием папки](/Apache+StaticSite/Apache+StaticSite4.md)
+- [Запустите Apache с монтированием папки](/Lab's/Apache+StaticSite/Apache+StaticSite4.md)

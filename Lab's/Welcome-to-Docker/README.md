@@ -8,8 +8,8 @@
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/Welcome-to-Docker/welcometodocker1.md)
+- [Подготовка](/Lab's/Welcome-to-Docker/welcometodocker1.md)
 
-- [Проверка не занят ли порт 8088 другим приложением](/Welcome-to-Docker/welcometodocker2.md)
+- [Проверка не занят ли порт 8088 другим приложением](/Lab's/Welcome-to-Docker/welcometodocker2.md)
 
-- [Загрузить образ, создать и запустить контейнер](/Welcome-to-Docker/welcometodocker3.md)
+- [Загрузить образ, создать и запустить контейнер](/Lab's/Welcome-to-Docker/welcometodocker3.md)

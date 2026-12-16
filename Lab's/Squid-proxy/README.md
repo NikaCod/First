@@ -8,6 +8,6 @@
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/Squid-proxy/squid-proxy1.md)
+- [Подготовка](/Lab's/Squid-proxy/squid-proxy1.md)
 
-- [Получение образа, создание и запуск контейнера Squid proxy](/Squid-proxy/squid-proxy2.md)
+- [Получение образа, создание и запуск контейнера Squid proxy](/Lab's/Squid-proxy/squid-proxy2.md)

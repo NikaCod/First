@@ -8,8 +8,8 @@
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/MongoDB/mongodb.md)
+- [Подготовка](/Lab's/MongoDB/mongodb.md)
 
-- [Получение и запуск MongoDB](/MongoDB/mongodb2.md)
+- [Получение и запуск MongoDB](/Lab's/MongoDB/mongodb2.md)
 
-- [Выполнить несколько команд в базе данных MongoDB](/MongoDB/mongodb3.md)
+- [Выполнить несколько команд в базе данных MongoDB](/Lab's/MongoDB/mongodb3.md)

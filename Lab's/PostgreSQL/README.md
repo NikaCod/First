@@ -8,6 +8,6 @@
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/PostgreSQL/postgresql1.md)
+- [Подготовка](/Lab's/PostgreSQL/postgresql1.md)
 
-- [Получение образа с PostgreSQL, создание и запус контейнера](/PostgreSQL/postgresql2.md)
+- [Получение образа с PostgreSQL, создание и запус контейнера](/Lab's/PostgreSQL/postgresql2.md)

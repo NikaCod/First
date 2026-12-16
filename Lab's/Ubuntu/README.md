@@ -10,6 +10,6 @@
 
 Ubuntu - популярный Linux-дистрибутив.
 
-- [Подготовка](/Ubuntu/ubuntu1.md)
+- [Подготовка](/Lab's/Ubuntu/ubuntu1.md)
 
-- [Загрузка, запуск и вход во временный Ubuntu контейнер](/Ubuntu/ubuntu2.md)
+- [Загрузка, запуск и вход во временный Ubuntu контейнер](/Lab's/Ubuntu/ubuntu2.md)

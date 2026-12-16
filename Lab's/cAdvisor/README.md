@@ -10,8 +10,8 @@ cAdvisor (Container Advisor) — это инструмент с открытым
 
 > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы
 
-- [Подготовка](/cAdvisor/advisor1.md)
+- [Подготовка](/Lab's/cAdvisor/advisor1.md)
 
-- [Опционально: мониторинг Docker контейнеров](/cAdvisor/advisor2.md)
+- [Опционально: мониторинг Docker контейнеров](/Lab's/cAdvisor/advisor2.md)
 
-- [Загрузка, создание и запуск контейнера с cAdvisor в Windows Powershell](/cAdvisor/advisor3.md)
+- [Загрузка, создание и запуск контейнера с cAdvisor в Windows Powershell](/Lab's/cAdvisor/advisor3.md)
