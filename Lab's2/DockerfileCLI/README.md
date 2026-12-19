@@ -13,3 +13,5 @@
 - [Ruby](/Lab's2/DockerfileCLI/DockerfileRuby/README.md)
 
 - [TypeScript](/Lab's2/DockerfileCLI/DockerfileTypeScript/README.md)
+
+- [Java](/Lab's2/DockerfileCLI/DockerfileJava/README.md)
