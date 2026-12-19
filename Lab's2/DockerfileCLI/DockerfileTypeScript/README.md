@@ -125,4 +125,4 @@ docker run -it --rm my-ts-app
 
 > Вы можете увидеть: Hello, Developer! Welcome to TypeScript in Docker! 🐳
 
-![]()
+![](/img/dockerfiletypescript.png)

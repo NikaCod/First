@@ -129,4 +129,6 @@ docker run -it --rm --entrypoint sh rust-app
 exit
 ```
 
-![]()
+![](/img/dockerfilerust1.png)
+
+![](/img/dockerfilerust2.png)

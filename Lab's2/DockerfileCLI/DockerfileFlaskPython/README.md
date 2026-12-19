@@ -105,8 +105,10 @@ docker build -t my-flask-app .
 docker run -d --name my-running-app -p 8082:5000 my-flask-app
 ```
 
+![](/img/dockerfileflaskpython1.png)
+
 ### 8. Проверка работы
 
 Откройте браузер и перейдите по адресу http://localhost:8082
 
-![]()
+![](/img/dockerflaskpython2.png)

@@ -53,4 +53,4 @@ docker run --rm my-python-app
 
 Если всё прошло успешно, вы увидите вывод: Hello from Python in Docker! 🐍
 
-![]()
+![](/img/dockerfilepython.png)

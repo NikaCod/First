@@ -57,6 +57,8 @@ docker build -t my-site .
 docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-site
 ```
 
+![](/img/dockerfilenginx1.png)
+
 Пояснение:
 
 - -v "$(pwd)":/usr/share/nginx/html — монтирует вашу текущую папку (где лежит index.html) в директорию, откуда Nginx берёт файлы.
@@ -67,4 +69,4 @@ docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-sit
 
 Откройте в браузере http://localhost:8081 для проверки
 
-![]()
+![](/img/dockerfilenginx2.png)

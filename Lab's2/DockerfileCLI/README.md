@@ -1,34 +1,15 @@
-# Dockerfile. Hello-world
+# Лабораторные работы Docker Dockerfile CLI
 
-### В каталоге для Docker-проектов создайте структуру проекта командой Bash:
+- [Привет, Docker](/Lab's2/DockerfileCLI/DockerfileHelloWorld/README.md)
 
-```shell
-mkdir -p hello-world && touch hello-world/Dockerfile && cd hello-world
-```
+- [Статический сайт на веб-сервере](/Lab's2/DockerfileCLI/DockerfileNginx/README.md)
 
-Содержимое файла Dockerfile
+- [Простое приложение на Python](/Lab's2/DockerfileCLI/DockerfilePython/README.md)
 
-```shell
-# Используем минимальный базовый образ Alpine Linux
-FROM alpine:latest
-# Команда, которая выполнится при запуске контейнера
-CMD ["echo", "Привет, Docker! 🐳"]
-```
+- [Flask Python](/Lab's2/DockerfileCLI/DockerfileFlaskPython/README.md)
 
-В командной строке, находясь в папке hello-world, выполнить:
+- [Rust](/Lab's2/DockerfileCLI/DockerfileRust/README.md)
 
-```shell
-docker build -t hello-world .
-```
+- [Ruby](/Lab's2/DockerfileCLI/DockerfileRuby/README.md)
 
->Флаг -t задает имя образа
-
-Создание и запуск контейнера:
-
-```shell
-docker run --rm hello-world
-```
-
-![](/img/11.png)
-
-![](/img/12.png)
+- [TypeScript](/Lab's2/DockerfileCLI/DockerfileTypeScript/README.md)
