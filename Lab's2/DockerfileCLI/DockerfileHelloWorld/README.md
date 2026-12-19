@@ -29,6 +29,4 @@ docker build -t hello-world .
 docker run --rm hello-world
 ```
 
-![](/img/11.png)
-
-![](/img/12.png)
+![](/img/dockerfilehelloworld11.png)
