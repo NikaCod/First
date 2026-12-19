@@ -15,3 +15,5 @@
 - [TypeScript](/Lab's2/DockerfileCLI/DockerfileTypeScript/README.md)
 
 - [Java](/Lab's2/DockerfileCLI/DockerfileJava/README.md)
+
+- [Pascal](/Lab's2/DockerfileCLI/DockerfilePascal/README.md)
