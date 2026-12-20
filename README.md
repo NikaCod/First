@@ -24,5 +24,5 @@
 
 # Лабораторные работы папка
 
-- [lab's1](/Lab's1/)
-- [lab's2](/Lab's2/DockerfileCLI/)
+- [lab's1](/Lab's/README.md)
+- [lab's2](/Lab's2/DockerfileCLI/README.md)
