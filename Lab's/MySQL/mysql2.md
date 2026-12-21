@@ -15,6 +15,8 @@ docker run -d \
   mysql:8
 ```
 
+![](/img/mysql2.png)
+
 2. Подключиться
 
 

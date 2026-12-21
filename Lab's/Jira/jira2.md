@@ -6,6 +6,8 @@
 docker run -d --name jira -p 2990:8080 atlassian/jira-software:latest
 ```
 
+![](/img/jira2.png)
+
 или (альтернатива)
 
 ```shell

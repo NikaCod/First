@@ -25,3 +25,5 @@ exit
 ```shell
 docker run --rm node:alpine node -e "console.log('Hello')"
 ```
+
+![](/img/nodejs2.png)
